@@ -1,0 +1,3126 @@
+[
+  {
+    "parent": "element",
+    "child": "Aluminium"
+  },
+  {
+    "parent": "element",
+    "child": "Americium"
+  },
+  {
+    "parent": "element",
+    "child": "Antimony"
+  },
+  {
+    "parent": "series element",
+    "child": "Antimony"
+  },
+  {
+    "parent": "atom",
+    "child": "Antimony Atom"
+  },
+  {
+    "parent": "element",
+    "child": "Argon"
+  },
+  {
+    "parent": "atom",
+    "child": "Barium Atom"
+  },
+  {
+    "parent": "element",
+    "child": "Berkelium"
+  },
+  {
+    "parent": "atom",
+    "child": "Berkelium Atom"
+  },
+  {
+    "parent": "atom",
+    "child": "Beryllium Atom"
+  },
+  {
+    "parent": "element",
+    "child": "Bismuth"
+  },
+  {
+    "parent": "series element",
+    "child": "Bismuth"
+  },
+  {
+    "parent": "element",
+    "child": "Bohrium"
+  },
+  {
+    "parent": "atom",
+    "child": "Bohrium Atom"
+  },
+  {
+    "parent": "atom",
+    "child": "Bromine Atom"
+  },
+  {
+    "parent": "identifier",
+    "child": "CAS name"
+  },
+  {
+    "parent": "information",
+    "child": "CAS name"
+  },
+  {
+    "parent": "name",
+    "child": "CAS name"
+  },
+  {
+    "parent": "carbon group element",
+    "child": "Carbon"
+  },
+  {
+    "parent": "element",
+    "child": "Carbon"
+  },
+  {
+    "parent": "atom",
+    "child": "Carbon Atom"
+  },
+  {
+    "parent": "atom",
+    "child": "Chlorine Atom"
+  },
+  {
+    "parent": "element",
+    "child": "Chromium"
+  },
+  {
+    "parent": "atom",
+    "child": "Chromium Atom"
+  },
+  {
+    "parent": "element",
+    "child": "Cobalt"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "Concentration"
+  },
+  {
+    "parent": "measured property",
+    "child": "Concentration"
+  },
+  {
+    "parent": "element",
+    "child": "Copper"
+  },
+  {
+    "parent": "atom",
+    "child": "Copper Atom"
+  },
+  {
+    "parent": "LIsomer",
+    "child": "D or L isomer"
+  },
+  {
+    "parent": "OpticalIsomer",
+    "child": "D or L isomer"
+  },
+  {
+    "parent": "isomer",
+    "child": "D or L isomer"
+  },
+  {
+    "parent": "unit",
+    "child": "DerivedUnit"
+  },
+  {
+    "parent": "displacement reaction",
+    "child": "DoubleDisplacementReaction"
+  },
+  {
+    "parent": "element",
+    "child": "Dubnium"
+  },
+  {
+    "parent": "atom",
+    "child": "Dubnium Atom"
+  },
+  {
+    "parent": "atom",
+    "child": "Dysprosium Atom"
+  },
+  {
+    "parent": "atom",
+    "child": "Einsteinium Atom"
+  },
+  {
+    "parent": "element",
+    "child": "Fermium"
+  },
+  {
+    "parent": "atom",
+    "child": "Fluorine Atom"
+  },
+  {
+    "parent": "element",
+    "child": "Francium"
+  },
+  {
+    "parent": "atom",
+    "child": "Gadolinium Atom"
+  },
+  {
+    "parent": "element",
+    "child": "Gallium"
+  },
+  {
+    "parent": "atom",
+    "child": "Gold Atom"
+  },
+  {
+    "parent": "atom",
+    "child": "Hafnium Atom"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "Hardness"
+  },
+  {
+    "parent": "extensive property",
+    "child": "Hardness"
+  },
+  {
+    "parent": "material category",
+    "child": "Hardness"
+  },
+  {
+    "parent": "measured property",
+    "child": "Hardness"
+  },
+  {
+    "parent": "quality",
+    "child": "Hardness"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "Hardness Range"
+  },
+  {
+    "parent": "measured property",
+    "child": "Hardness Range"
+  },
+  {
+    "parent": "Hardness Range",
+    "child": "Hardness Range Lower Bound"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "Hardness Range Lower Bound"
+  },
+  {
+    "parent": "measured property",
+    "child": "Hardness Range Lower Bound"
+  },
+  {
+    "parent": "Hardness Range",
+    "child": "Hardness Range Upper Bound"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "Hardness Range Upper Bound"
+  },
+  {
+    "parent": "measured property",
+    "child": "Hardness Range Upper Bound"
+  },
+  {
+    "parent": "element",
+    "child": "Hassium"
+  },
+  {
+    "parent": "series element",
+    "child": "Hassium"
+  },
+  {
+    "parent": "element",
+    "child": "Helium"
+  },
+  {
+    "parent": "element",
+    "child": "Indium"
+  },
+  {
+    "parent": "atom",
+    "child": "Iodine Atom"
+  },
+  {
+    "parent": "element",
+    "child": "Iridium"
+  },
+  {
+    "parent": "D or L isomer",
+    "child": "LIsomer"
+  },
+  {
+    "parent": "isomer",
+    "child": "LIsomer"
+  },
+  {
+    "parent": "organic compound",
+    "child": "LIsomer"
+  },
+  {
+    "parent": "atom",
+    "child": "Lanthanum Atom"
+  },
+  {
+    "parent": "Lattice Parameter",
+    "child": "Lattice Parameter A"
+  },
+  {
+    "parent": "Lattice Parameter",
+    "child": "Lattice Parameter B"
+  },
+  {
+    "parent": "Lattice Parameter",
+    "child": "Lattice Parameter C"
+  },
+  {
+    "parent": "atom",
+    "child": "Lead Atom"
+  },
+  {
+    "parent": "element",
+    "child": "Manganese"
+  },
+  {
+    "parent": "atom",
+    "child": "Meitnerium Atom"
+  },
+  {
+    "parent": "element",
+    "child": "Mendelevium"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "MolecularQuality"
+  },
+  {
+    "parent": "measured property",
+    "child": "MolecularQuality"
+  },
+  {
+    "parent": "MolecularQuality",
+    "child": "MoleculeComponentCount"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "MoleculeComponentCount"
+  },
+  {
+    "parent": "atom",
+    "child": "Molybdenum Atom"
+  },
+  {
+    "parent": "isomer",
+    "child": "OpticalIsomer"
+  },
+  {
+    "parent": "atom",
+    "child": "Osmium Atom"
+  },
+  {
+    "parent": "atom",
+    "child": "Phosphorus Atom"
+  },
+  {
+    "parent": "element",
+    "child": "Platinum"
+  },
+  {
+    "parent": "atom",
+    "child": "Plutonium Atom"
+  },
+  {
+    "parent": "element",
+    "child": "Polonium"
+  },
+  {
+    "parent": "element",
+    "child": "Potassium"
+  },
+  {
+    "parent": "atom",
+    "child": "Promethium Atom"
+  },
+  {
+    "parent": "element",
+    "child": "Protactinium"
+  },
+  {
+    "parent": "series element",
+    "child": "Protactinium"
+  },
+  {
+    "parent": "chemical agent",
+    "child": "Reagent"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "Reagent"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "Reagent"
+  },
+  {
+    "parent": "compound",
+    "child": "Reagent"
+  },
+  {
+    "parent": "material",
+    "child": "Reagent"
+  },
+  {
+    "parent": "mixture",
+    "child": "Reagent"
+  },
+  {
+    "parent": "element",
+    "child": "Rhenium"
+  },
+  {
+    "parent": "element",
+    "child": "Rhodium"
+  },
+  {
+    "parent": "element",
+    "child": "Roentgenium"
+  },
+  {
+    "parent": "series element",
+    "child": "Roentgenium"
+  },
+  {
+    "parent": "atom",
+    "child": "Ruthenium Atom"
+  },
+  {
+    "parent": "atom",
+    "child": "Rutherfordium Atom"
+  },
+  {
+    "parent": "element",
+    "child": "Samarium"
+  },
+  {
+    "parent": "series element",
+    "child": "Samarium"
+  },
+  {
+    "parent": "atom",
+    "child": "Scandium Atom"
+  },
+  {
+    "parent": "atom",
+    "child": "Seaborgium Atom"
+  },
+  {
+    "parent": "element",
+    "child": "Silicon"
+  },
+  {
+    "parent": "atom",
+    "child": "Silver Atom"
+  },
+  {
+    "parent": "atom",
+    "child": "Sodium Atom"
+  },
+  {
+    "parent": "element",
+    "child": "Tantalum"
+  },
+  {
+    "parent": "element",
+    "child": "Technetium"
+  },
+  {
+    "parent": "series element",
+    "child": "Technetium"
+  },
+  {
+    "parent": "atom",
+    "child": "Technetium Atom"
+  },
+  {
+    "parent": "measured property",
+    "child": "Temperature Range"
+  },
+  {
+    "parent": "Temperature Range",
+    "child": "Temperature Range Lower Bound"
+  },
+  {
+    "parent": "measured property",
+    "child": "Temperature Range Lower Bound"
+  },
+  {
+    "parent": "Temperature Range",
+    "child": "Temperature Range Upper Bound"
+  },
+  {
+    "parent": "measured property",
+    "child": "Temperature Range Upper Bound"
+  },
+  {
+    "parent": "element",
+    "child": "Thallium"
+  },
+  {
+    "parent": "element",
+    "child": "Thorium"
+  },
+  {
+    "parent": "atom",
+    "child": "Thorium Atom"
+  },
+  {
+    "parent": "element",
+    "child": "Thulium"
+  },
+  {
+    "parent": "atom",
+    "child": "Titanium Atom"
+  },
+  {
+    "parent": "element",
+    "child": "Ununpentium"
+  },
+  {
+    "parent": "element",
+    "child": "Unununium"
+  },
+  {
+    "parent": "element",
+    "child": "Ytterbium"
+  },
+  {
+    "parent": "atom",
+    "child": "Zinc Atom"
+  },
+  {
+    "parent": "atom",
+    "child": "Zirconium Atom"
+  },
+  {
+    "parent": "absorbed dose rate",
+    "child": "absorbed dose"
+  },
+  {
+    "parent": "measured property",
+    "child": "absorbed dose"
+  },
+  {
+    "parent": "radiation",
+    "child": "absorbed dose"
+  },
+  {
+    "parent": "absorbed dose",
+    "child": "absorbed dose rate"
+  },
+  {
+    "parent": "electromagnetic radation",
+    "child": "absorbed dose rate"
+  },
+  {
+    "parent": "measured property",
+    "child": "absorbed dose rate"
+  },
+  {
+    "parent": "radiation",
+    "child": "absorbed dose rate"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "absorbed dose unit"
+  },
+  {
+    "parent": "electromagnetic radiation unit",
+    "child": "absorbed dose unit"
+  },
+  {
+    "parent": "exposure unit",
+    "child": "absorbed dose unit"
+  },
+  {
+    "parent": "radiation",
+    "child": "absorbed dose unit"
+  },
+  {
+    "parent": "radiation unit",
+    "child": "absorbed dose unit"
+  },
+  {
+    "parent": "unit",
+    "child": "absorbed dose unit"
+  },
+  {
+    "parent": "chemical reaction",
+    "child": "acid-base reaction"
+  },
+  {
+    "parent": "inorganic reaction",
+    "child": "acid-base reaction"
+  },
+  {
+    "parent": "Concentration",
+    "child": "acidic"
+  },
+  {
+    "parent": "acid-base reaction",
+    "child": "acidic"
+  },
+  {
+    "parent": "acidity",
+    "child": "acidic"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "acidic"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "acidic"
+  },
+  {
+    "parent": "Concentration",
+    "child": "acidity"
+  },
+  {
+    "parent": "acidic",
+    "child": "acidity"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "acidity"
+  },
+  {
+    "parent": "element",
+    "child": "actinide"
+  },
+  {
+    "parent": "acyl halide",
+    "child": "acyl fluoride"
+  },
+  {
+    "parent": "acyl halide group",
+    "child": "acyl fluoride"
+  },
+  {
+    "parent": "acyl fluoride",
+    "child": "acyl fluoride group"
+  },
+  {
+    "parent": "acyl halide",
+    "child": "acyl fluoride group"
+  },
+  {
+    "parent": "acyl halide group",
+    "child": "acyl fluoride group"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "acyl fluoride group"
+  },
+  {
+    "parent": "organic group",
+    "child": "acyl fluoride group"
+  },
+  {
+    "parent": "acyl halide group",
+    "child": "acyl halide"
+  },
+  {
+    "parent": "acyl halide",
+    "child": "acyl halide group"
+  },
+  {
+    "parent": "organic group",
+    "child": "acyl halide group"
+  },
+  {
+    "parent": "chemical reaction",
+    "child": "addition reaction"
+  },
+  {
+    "parent": "organic reaction",
+    "child": "addition reaction"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "alcohol"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "alcohol"
+  },
+  {
+    "parent": "object",
+    "child": "alcohol"
+  },
+  {
+    "parent": "organic compound",
+    "child": "alcohol"
+  },
+  {
+    "parent": "solute",
+    "child": "alcohol"
+  },
+  {
+    "parent": "solvent",
+    "child": "alcohol"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "aldehyde group"
+  },
+  {
+    "parent": "organic group",
+    "child": "aldehyde group"
+  },
+  {
+    "parent": "hydrocarbon",
+    "child": "alkyl"
+  },
+  {
+    "parent": "organic group",
+    "child": "alkyl"
+  },
+  {
+    "parent": "carbon allotrope",
+    "child": "allotrope"
+  },
+  {
+    "parent": "material",
+    "child": "allotrope"
+  },
+  {
+    "parent": "organic compound",
+    "child": "amide"
+  },
+  {
+    "parent": "organic group",
+    "child": "amide"
+  },
+  {
+    "parent": "amine group",
+    "child": "amine"
+  },
+  {
+    "parent": "organic group",
+    "child": "amine group"
+  },
+  {
+    "parent": "Carbon",
+    "child": "amorphous carbon"
+  },
+  {
+    "parent": "carbon allotrope",
+    "child": "amorphous carbon"
+  },
+  {
+    "parent": "material category",
+    "child": "amorphous carbon"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "amount of substance"
+  },
+  {
+    "parent": "measured property",
+    "child": "amount of substance"
+  },
+  {
+    "parent": "Concentration",
+    "child": "amount of substance concentration"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "amount of substance concentration"
+  },
+  {
+    "parent": "measured property",
+    "child": "amount of substance concentration"
+  },
+  {
+    "parent": "unit",
+    "child": "amount of substance unit"
+  },
+  {
+    "parent": "measured property",
+    "child": "angle"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "angle unit"
+  },
+  {
+    "parent": "unit",
+    "child": "angle unit"
+  },
+  {
+    "parent": "measured property",
+    "child": "angular acceleration"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "angular acceleration unit"
+  },
+  {
+    "parent": "unit",
+    "child": "angular acceleration unit"
+  },
+  {
+    "parent": "measured property",
+    "child": "angular velocity"
+  },
+  {
+    "parent": "continuant",
+    "child": "area"
+  },
+  {
+    "parent": "measured property",
+    "child": "area"
+  },
+  {
+    "parent": "occurrent",
+    "child": "area"
+  },
+  {
+    "parent": "spatial_region",
+    "child": "area"
+  },
+  {
+    "parent": "density",
+    "child": "area density"
+  },
+  {
+    "parent": "measured property",
+    "child": "area density"
+  },
+  {
+    "parent": "measured property",
+    "child": "atom property"
+  },
+  {
+    "parent": "atom property",
+    "child": "atomic number"
+  },
+  {
+    "parent": "unit",
+    "child": "band gap unit"
+  },
+  {
+    "parent": "Concentration",
+    "child": "basic"
+  },
+  {
+    "parent": "Reagent",
+    "child": "basic"
+  },
+  {
+    "parent": "chemical agent",
+    "child": "basic"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "basic"
+  },
+  {
+    "parent": "material quality",
+    "child": "basic"
+  },
+  {
+    "parent": "object",
+    "child": "basic"
+  },
+  {
+    "parent": "chemical interaction",
+    "child": "bond"
+  },
+  {
+    "parent": "covalent bond",
+    "child": "bond"
+  },
+  {
+    "parent": "object",
+    "child": "bond"
+  },
+  {
+    "parent": "elastic modulus",
+    "child": "bulk modulus"
+  },
+  {
+    "parent": "extensive property",
+    "child": "bulk modulus"
+  },
+  {
+    "parent": "intensive property",
+    "child": "bulk modulus"
+  },
+  {
+    "parent": "identifier",
+    "child": "canonical smiles"
+  },
+  {
+    "parent": "measured property",
+    "child": "capacitance"
+  },
+  {
+    "parent": "unit",
+    "child": "capacitance unit"
+  },
+  {
+    "parent": "allotrope",
+    "child": "carbon allotrope"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "carbon group"
+  },
+  {
+    "parent": "organic group",
+    "child": "carbon group"
+  },
+  {
+    "parent": "group element",
+    "child": "carbon group element"
+  },
+  {
+    "parent": "organic group",
+    "child": "carbon group element"
+  },
+  {
+    "parent": "carbon allotrope",
+    "child": "carbon nanofoam"
+  },
+  {
+    "parent": "material category",
+    "child": "carbon nanofoam"
+  },
+  {
+    "parent": "acidic",
+    "child": "carboxylic acid"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "carboxylic acid"
+  },
+  {
+    "parent": "organic compound",
+    "child": "carboxylic acid"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "catalytic activity"
+  },
+  {
+    "parent": "chemical reaction",
+    "child": "catalytic activity"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "catalytic concentration unit"
+  },
+  {
+    "parent": "concentration unit",
+    "child": "catalytic concentration unit"
+  },
+  {
+    "parent": "unit",
+    "child": "catalytic concentration unit"
+  },
+  {
+    "parent": "chemical interaction",
+    "child": "catalyzed reaction"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "catalyzed reaction"
+  },
+  {
+    "parent": "chemical reaction",
+    "child": "catalyzed reaction"
+  },
+  {
+    "parent": "organic reaction",
+    "child": "catalyzed reaction"
+  },
+  {
+    "parent": "process",
+    "child": "catalyzed reaction"
+  },
+  {
+    "parent": "Reagent",
+    "child": "chemical agent"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "chemical agent"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "chemical agent"
+  },
+  {
+    "parent": "compound",
+    "child": "chemical agent"
+  },
+  {
+    "parent": "MolecularQuality",
+    "child": "chemical conformation"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "chemical conformation"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "chemical interaction"
+  },
+  {
+    "parent": "electronic interaction",
+    "child": "chemical interaction"
+  },
+  {
+    "parent": "process",
+    "child": "chemical interaction"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "chemical phase"
+  },
+  {
+    "parent": "common chemical phase",
+    "child": "chemical phase"
+  },
+  {
+    "parent": "material quality",
+    "child": "chemical quality"
+  },
+  {
+    "parent": "quality",
+    "child": "chemical quality"
+  },
+  {
+    "parent": "chemical interaction",
+    "child": "chemical reaction"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "chemical reaction"
+  },
+  {
+    "parent": "process",
+    "child": "chemical reaction"
+  },
+  {
+    "parent": "chemical interaction",
+    "child": "chemical reaction pathway"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "chemical reaction pathway"
+  },
+  {
+    "parent": "chemical reaction",
+    "child": "chemical reaction pathway"
+  },
+  {
+    "parent": "process",
+    "child": "chemical reaction pathway"
+  },
+  {
+    "parent": "processual_context",
+    "child": "chemical reaction pathway"
+  },
+  {
+    "parent": "processual_entity",
+    "child": "chemical reaction pathway"
+  },
+  {
+    "parent": "Reagent",
+    "child": "chemical substance"
+  },
+  {
+    "parent": "chemical agent",
+    "child": "chemical substance"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "chemical substance"
+  },
+  {
+    "parent": "material",
+    "child": "chemical substance"
+  },
+  {
+    "parent": "material category",
+    "child": "chemical substance"
+  },
+  {
+    "parent": "object",
+    "child": "chemical substance"
+  },
+  {
+    "parent": "OpticalIsomer",
+    "child": "cis/trans isomer"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "cis/trans isomer"
+  },
+  {
+    "parent": "isomer",
+    "child": "cis/trans isomer"
+  },
+  {
+    "parent": "chemical conformation",
+    "child": "clinal conformation"
+  },
+  {
+    "parent": "chemical phase",
+    "child": "common chemical phase"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "common chemical phase"
+  },
+  {
+    "parent": "Reagent",
+    "child": "compound"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "compound"
+  },
+  {
+    "parent": "mixture",
+    "child": "compound"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "concentration unit"
+  },
+  {
+    "parent": "unit",
+    "child": "concentration unit"
+  },
+  {
+    "parent": "measured property",
+    "child": "conduction"
+  },
+  {
+    "parent": "process",
+    "child": "conduction"
+  },
+  {
+    "parent": "electric conduction unit",
+    "child": "conduction unit"
+  },
+  {
+    "parent": "unit",
+    "child": "conduction unit"
+  },
+  {
+    "parent": "continuant",
+    "child": "connected_temporal_region"
+  },
+  {
+    "parent": "occurrent",
+    "child": "connected_temporal_region"
+  },
+  {
+    "parent": "scattered_spatiotemporal_region",
+    "child": "connected_temporal_region"
+  },
+  {
+    "parent": "spatiotemporal_region",
+    "child": "connected_temporal_region"
+  },
+  {
+    "parent": "temporal_region",
+    "child": "connected_temporal_region"
+  },
+  {
+    "parent": "independent_continuant",
+    "child": "continuant"
+  },
+  {
+    "parent": "object",
+    "child": "continuant"
+  },
+  {
+    "parent": "occurrent",
+    "child": "continuant"
+  },
+  {
+    "parent": "bond",
+    "child": "covalent bond"
+  },
+  {
+    "parent": "MolecularQuality",
+    "child": "defined stereo atom count"
+  },
+  {
+    "parent": "MoleculeComponentCount",
+    "child": "defined stereo atom count"
+  },
+  {
+    "parent": "atom property",
+    "child": "defined stereo atom count"
+  },
+  {
+    "parent": "Concentration",
+    "child": "density"
+  },
+  {
+    "parent": "measured property",
+    "child": "density"
+  },
+  {
+    "parent": "unit",
+    "child": "density unit"
+  },
+  {
+    "parent": "object",
+    "child": "diamond"
+  },
+  {
+    "parent": "D or L isomer",
+    "child": "diastereomer"
+  },
+  {
+    "parent": "LIsomer",
+    "child": "diastereomer"
+  },
+  {
+    "parent": "OpticalIsomer",
+    "child": "diastereomer"
+  },
+  {
+    "parent": "entity",
+    "child": "diastereomer"
+  },
+  {
+    "parent": "isomer",
+    "child": "diastereomer"
+  },
+  {
+    "parent": "molecule",
+    "child": "diastereomer"
+  },
+  {
+    "parent": "object",
+    "child": "diastereomer"
+  },
+  {
+    "parent": "stereoisomer",
+    "child": "diastereomer"
+  },
+  {
+    "parent": "chemical reaction",
+    "child": "displacement reaction"
+  },
+  {
+    "parent": "bond",
+    "child": "disulfide bond"
+  },
+  {
+    "parent": "covalent bond",
+    "child": "disulfide bond"
+  },
+  {
+    "parent": "ionic bond",
+    "child": "disulfide bond"
+  },
+  {
+    "parent": "chemical conformation",
+    "child": "eclipsed conformation"
+  },
+  {
+    "parent": "measured property",
+    "child": "elastic modulus"
+  },
+  {
+    "parent": "measured property",
+    "child": "electric charge density"
+  },
+  {
+    "parent": "unit",
+    "child": "electric charge density unit"
+  },
+  {
+    "parent": "unit",
+    "child": "electric charge unit"
+  },
+  {
+    "parent": "conduction unit",
+    "child": "electric conduction unit"
+  },
+  {
+    "parent": "unit",
+    "child": "electric conduction unit"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "electric current density unit"
+  },
+  {
+    "parent": "unit",
+    "child": "electric current density unit"
+  },
+  {
+    "parent": "extensive property",
+    "child": "electric field strength"
+  },
+  {
+    "parent": "measured property",
+    "child": "electric field strength"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "electric field strength unit"
+  },
+  {
+    "parent": "unit",
+    "child": "electric field strength unit"
+  },
+  {
+    "parent": "measured property",
+    "child": "electric resistance"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "electric resistance unit"
+  },
+  {
+    "parent": "electric conduction unit",
+    "child": "electric resistance unit"
+  },
+  {
+    "parent": "unit",
+    "child": "electric resistance unit"
+  },
+  {
+    "parent": "radiation",
+    "child": "electromagnetic radation"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "electromagnetic radiation unit"
+  },
+  {
+    "parent": "radiation unit",
+    "child": "electromagnetic radiation unit"
+  },
+  {
+    "parent": "unit",
+    "child": "electromagnetic radiation unit"
+  },
+  {
+    "parent": "chemical interaction",
+    "child": "electronic interaction"
+  },
+  {
+    "parent": "periodic table element",
+    "child": "element"
+  },
+  {
+    "parent": "measured property",
+    "child": "energy"
+  },
+  {
+    "parent": "density",
+    "child": "energy density"
+  },
+  {
+    "parent": "measured property",
+    "child": "energy density"
+  },
+  {
+    "parent": "density unit",
+    "child": "energy density unit"
+  },
+  {
+    "parent": "energy unit",
+    "child": "energy density unit"
+  },
+  {
+    "parent": "unit",
+    "child": "energy density unit"
+  },
+  {
+    "parent": "unit",
+    "child": "energy unit"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "enthalpy"
+  },
+  {
+    "parent": "energy",
+    "child": "enthalpy"
+  },
+  {
+    "parent": "intensive property",
+    "child": "enthalpy"
+  },
+  {
+    "parent": "molar energy",
+    "child": "enthalpy"
+  },
+  {
+    "parent": "object",
+    "child": "entity"
+  },
+  {
+    "parent": "realizable_entity",
+    "child": "entity"
+  },
+  {
+    "parent": "MolecularQuality",
+    "child": "entropy"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "entropy"
+  },
+  {
+    "parent": "measured property",
+    "child": "entropy"
+  },
+  {
+    "parent": "unit",
+    "child": "entropy unit"
+  },
+  {
+    "parent": "organic compound",
+    "child": "ester"
+  },
+  {
+    "parent": "organic group",
+    "child": "ester"
+  },
+  {
+    "parent": "Reagent",
+    "child": "ether"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "ether"
+  },
+  {
+    "parent": "organic compound",
+    "child": "ether"
+  },
+  {
+    "parent": "organic group",
+    "child": "ether"
+  },
+  {
+    "parent": "solvent",
+    "child": "ether"
+  },
+  {
+    "parent": "ether",
+    "child": "ether group"
+  },
+  {
+    "parent": "organic group",
+    "child": "ether group"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "exposure unit"
+  },
+  {
+    "parent": "electromagnetic radation",
+    "child": "exposure unit"
+  },
+  {
+    "parent": "electromagnetic radiation unit",
+    "child": "exposure unit"
+  },
+  {
+    "parent": "information unit",
+    "child": "exposure unit"
+  },
+  {
+    "parent": "measured property",
+    "child": "exposure unit"
+  },
+  {
+    "parent": "radiation unit",
+    "child": "exposure unit"
+  },
+  {
+    "parent": "unit",
+    "child": "exposure unit"
+  },
+  {
+    "parent": "intensive property",
+    "child": "extensive property"
+  },
+  {
+    "parent": "measured property",
+    "child": "extensive property"
+  },
+  {
+    "parent": "quality",
+    "child": "extensive property"
+  },
+  {
+    "parent": "realizable_entity",
+    "child": "extensive property"
+  },
+  {
+    "parent": "extensive property",
+    "child": "flexural strength"
+  },
+  {
+    "parent": "intensive property",
+    "child": "flexural strength"
+  },
+  {
+    "parent": "measured property",
+    "child": "flexural strength"
+  },
+  {
+    "parent": "occurrent",
+    "child": "force"
+  },
+  {
+    "parent": "electric charge",
+    "child": "formal charge"
+  },
+  {
+    "parent": "negative charge",
+    "child": "formal charge"
+  },
+  {
+    "parent": "positive charge",
+    "child": "formal charge"
+  },
+  {
+    "parent": "total formal charge",
+    "child": "formal charge"
+  },
+  {
+    "parent": "Carbon",
+    "child": "graphite"
+  },
+  {
+    "parent": "carbon allotrope",
+    "child": "graphite"
+  },
+  {
+    "parent": "element",
+    "child": "graphite"
+  },
+  {
+    "parent": "material category",
+    "child": "graphite"
+  },
+  {
+    "parent": "group element",
+    "child": "group 12 element"
+  },
+  {
+    "parent": "group element",
+    "child": "group 2 element"
+  },
+  {
+    "parent": "group element",
+    "child": "group 3 element"
+  },
+  {
+    "parent": "group element",
+    "child": "group 5 element"
+  },
+  {
+    "parent": "group element",
+    "child": "group 6 element"
+  },
+  {
+    "parent": "group element",
+    "child": "group 8 element"
+  },
+  {
+    "parent": "periodic table element",
+    "child": "group element"
+  },
+  {
+    "parent": "continuant",
+    "child": "hall"
+  },
+  {
+    "parent": "material category",
+    "child": "hall"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "halogen"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "heat capacity"
+  },
+  {
+    "parent": "extensive property",
+    "child": "heat capacity"
+  },
+  {
+    "parent": "intensive property",
+    "child": "heat capacity"
+  },
+  {
+    "parent": "measured property",
+    "child": "heat capacity"
+  },
+  {
+    "parent": "cyclic",
+    "child": "hetero cyclic ring"
+  },
+  {
+    "parent": "heterocyclic",
+    "child": "hetero cyclic ring"
+  },
+  {
+    "parent": "ring",
+    "child": "hetero cyclic ring"
+  },
+  {
+    "parent": "cyclic",
+    "child": "heterocyclic"
+  },
+  {
+    "parent": "hetero cyclic ring",
+    "child": "heterocyclic"
+  },
+  {
+    "parent": "organic group",
+    "child": "heterocyclic"
+  },
+  {
+    "parent": "ring",
+    "child": "heterocyclic"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "heterogeneous mixture"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "heterogeneous mixture"
+  },
+  {
+    "parent": "material category",
+    "child": "heterogeneous mixture"
+  },
+  {
+    "parent": "mixture",
+    "child": "heterogeneous mixture"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "hydrocarbon"
+  },
+  {
+    "parent": "organic compound",
+    "child": "hydrocarbon"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "hydrophilic"
+  },
+  {
+    "parent": "hydrophobicity",
+    "child": "hydrophilic"
+  },
+  {
+    "parent": "polar solvent",
+    "child": "hydrophilic"
+  },
+  {
+    "parent": "polarity",
+    "child": "hydrophilic"
+  },
+  {
+    "parent": "MolecularQuality",
+    "child": "hydrophobicity"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "hydrophobicity"
+  },
+  {
+    "parent": "organic group",
+    "child": "hydroxyl group"
+  },
+  {
+    "parent": "information",
+    "child": "identifier"
+  },
+  {
+    "parent": "information unit",
+    "child": "identifier"
+  },
+  {
+    "parent": "occurrent",
+    "child": "identifier"
+  },
+  {
+    "parent": "extensive property",
+    "child": "illuminance"
+  },
+  {
+    "parent": "intensive property",
+    "child": "illuminance"
+  },
+  {
+    "parent": "electromagnetic radiation unit",
+    "child": "illuminance unit"
+  },
+  {
+    "parent": "unit",
+    "child": "illuminance unit"
+  },
+  {
+    "parent": "identifier",
+    "child": "inchi"
+  },
+  {
+    "parent": "information",
+    "child": "inchi"
+  },
+  {
+    "parent": "continuant",
+    "child": "independent_continuant"
+  },
+  {
+    "parent": "occurrent",
+    "child": "independent_continuant"
+  },
+  {
+    "parent": "measured property",
+    "child": "inductance"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "information"
+  },
+  {
+    "parent": "measured property",
+    "child": "information"
+  },
+  {
+    "parent": "object",
+    "child": "information"
+  },
+  {
+    "parent": "occurrent",
+    "child": "information"
+  },
+  {
+    "parent": "unit",
+    "child": "information unit"
+  },
+  {
+    "parent": "chemical interaction",
+    "child": "inorganic reaction"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "inorganic reaction"
+  },
+  {
+    "parent": "chemical reaction",
+    "child": "inorganic reaction"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "intensive property"
+  },
+  {
+    "parent": "extensive property",
+    "child": "intensive property"
+  },
+  {
+    "parent": "measured property",
+    "child": "intensive property"
+  },
+  {
+    "parent": "quality",
+    "child": "intensive property"
+  },
+  {
+    "parent": "realizable_entity",
+    "child": "intensive property"
+  },
+  {
+    "parent": "bond",
+    "child": "ionic bond"
+  },
+  {
+    "parent": "covalent bond",
+    "child": "ionic bond"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "irradiance unit"
+  },
+  {
+    "parent": "electromagnetic radation",
+    "child": "irradiance unit"
+  },
+  {
+    "parent": "electromagnetic radiation unit",
+    "child": "irradiance unit"
+  },
+  {
+    "parent": "unit",
+    "child": "irradiance unit"
+  },
+  {
+    "parent": "OpticalIsomer",
+    "child": "isomer"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "isomer"
+  },
+  {
+    "parent": "compound",
+    "child": "isomer"
+  },
+  {
+    "parent": "molecule",
+    "child": "isomer"
+  },
+  {
+    "parent": "organic compound",
+    "child": "isomer"
+  },
+  {
+    "parent": "extensive property",
+    "child": "length"
+  },
+  {
+    "parent": "measured property",
+    "child": "length"
+  },
+  {
+    "parent": "density unit",
+    "child": "linear density unit"
+  },
+  {
+    "parent": "unit",
+    "child": "linear density unit"
+  },
+  {
+    "parent": "chemical phase",
+    "child": "liquid phase"
+  },
+  {
+    "parent": "common chemical phase",
+    "child": "liquid phase"
+  },
+  {
+    "parent": "uncommon chemical phase",
+    "child": "liquid phase"
+  },
+  {
+    "parent": "electromagnetic radation",
+    "child": "luminance"
+  },
+  {
+    "parent": "extensive property",
+    "child": "luminance"
+  },
+  {
+    "parent": "measured property",
+    "child": "luminance"
+  },
+  {
+    "parent": "occurrent",
+    "child": "luminance"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "luminance unit"
+  },
+  {
+    "parent": "electromagnetic radation",
+    "child": "luminance unit"
+  },
+  {
+    "parent": "electromagnetic radiation unit",
+    "child": "luminance unit"
+  },
+  {
+    "parent": "unit",
+    "child": "luminance unit"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "luminous flux unit"
+  },
+  {
+    "parent": "electromagnetic radation",
+    "child": "luminous flux unit"
+  },
+  {
+    "parent": "electromagnetic radiation unit",
+    "child": "luminous flux unit"
+  },
+  {
+    "parent": "unit",
+    "child": "luminous flux unit"
+  },
+  {
+    "parent": "electromagnetic radation",
+    "child": "luminous intensity"
+  },
+  {
+    "parent": "extensive property",
+    "child": "luminous intensity"
+  },
+  {
+    "parent": "intensive property",
+    "child": "luminous intensity"
+  },
+  {
+    "parent": "measured property",
+    "child": "luminous intensity"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "luminous intensity unit"
+  },
+  {
+    "parent": "electromagnetic radiation unit",
+    "child": "luminous intensity unit"
+  },
+  {
+    "parent": "unit",
+    "child": "luminous intensity unit"
+  },
+  {
+    "parent": "extensive property",
+    "child": "magnetic field strength"
+  },
+  {
+    "parent": "measured property",
+    "child": "magnetic field strength"
+  },
+  {
+    "parent": "continuant",
+    "child": "magnetic flux"
+  },
+  {
+    "parent": "electromagnetic radation",
+    "child": "magnetic flux"
+  },
+  {
+    "parent": "electromagnetic radation",
+    "child": "magnetic flux density"
+  },
+  {
+    "parent": "magnetic field strength",
+    "child": "magnetic flux density"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "magnetic flux density unit"
+  },
+  {
+    "parent": "electromagnetic radiation unit",
+    "child": "magnetic flux density unit"
+  },
+  {
+    "parent": "unit",
+    "child": "magnetic flux density unit"
+  },
+  {
+    "parent": "measured property",
+    "child": "mass"
+  },
+  {
+    "parent": "occurrent",
+    "child": "mass"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "material"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "material"
+  },
+  {
+    "parent": "material category",
+    "child": "material"
+  },
+  {
+    "parent": "object",
+    "child": "material"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "material category"
+  },
+  {
+    "parent": "material",
+    "child": "material category"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "material quality"
+  },
+  {
+    "parent": "material category",
+    "child": "material quality"
+  },
+  {
+    "parent": "measured property",
+    "child": "material quality"
+  },
+  {
+    "parent": "quality",
+    "child": "material quality"
+  },
+  {
+    "parent": "extensive property",
+    "child": "measured property"
+  },
+  {
+    "parent": "quality",
+    "child": "measured property"
+  },
+  {
+    "parent": "scaled unit",
+    "child": "mega scaled unit"
+  },
+  {
+    "parent": "scaled unit",
+    "child": "micro scaled unit"
+  },
+  {
+    "parent": "Reagent",
+    "child": "mixture"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "mixture"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "mixture"
+  },
+  {
+    "parent": "heterogeneous mixture",
+    "child": "mixture"
+  },
+  {
+    "parent": "material",
+    "child": "mixture"
+  },
+  {
+    "parent": "object",
+    "child": "mixture"
+  },
+  {
+    "parent": "Concentration",
+    "child": "molality"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "molality"
+  },
+  {
+    "parent": "quality",
+    "child": "molality"
+  },
+  {
+    "parent": "energy",
+    "child": "molar energy"
+  },
+  {
+    "parent": "measured property",
+    "child": "molar energy"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "molar energy unit"
+  },
+  {
+    "parent": "energy unit",
+    "child": "molar energy unit"
+  },
+  {
+    "parent": "unit",
+    "child": "molar energy unit"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "molar entropy"
+  },
+  {
+    "parent": "entropy",
+    "child": "molar entropy"
+  },
+  {
+    "parent": "measured property",
+    "child": "molar entropy"
+  },
+  {
+    "parent": "MolecularQuality",
+    "child": "molecular geometry"
+  },
+  {
+    "parent": "MolecularQuality",
+    "child": "molecular mass"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "molecule"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "molecule"
+  },
+  {
+    "parent": "compound",
+    "child": "molecule"
+  },
+  {
+    "parent": "entity",
+    "child": "molecule"
+  },
+  {
+    "parent": "object",
+    "child": "molecule"
+  },
+  {
+    "parent": "organic compound",
+    "child": "molecule"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "moment of force unit"
+  },
+  {
+    "parent": "unit",
+    "child": "moment of force unit"
+  },
+  {
+    "parent": "identifier",
+    "child": "name"
+  },
+  {
+    "parent": "information",
+    "child": "name"
+  },
+  {
+    "parent": "occurrent",
+    "child": "name"
+  },
+  {
+    "parent": "electric charge",
+    "child": "negative charge"
+  },
+  {
+    "parent": "polarity",
+    "child": "negative charge"
+  },
+  {
+    "parent": "MolecularQuality",
+    "child": "non hydrogen atom count"
+  },
+  {
+    "parent": "MoleculeComponentCount",
+    "child": "non hydrogen atom count"
+  },
+  {
+    "parent": "atom property",
+    "child": "non hydrogen atom count"
+  },
+  {
+    "parent": "addition reaction",
+    "child": "non polar addition reaction"
+  },
+  {
+    "parent": "chemical reaction",
+    "child": "non polar addition reaction"
+  },
+  {
+    "parent": "organic reaction",
+    "child": "non polar addition reaction"
+  },
+  {
+    "parent": "Reagent",
+    "child": "nonpolar solvent"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "nonpolar solvent"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "nonpolar solvent"
+  },
+  {
+    "parent": "polar solvent",
+    "child": "nonpolar solvent"
+  },
+  {
+    "parent": "polarity",
+    "child": "nonpolar solvent"
+  },
+  {
+    "parent": "solvent",
+    "child": "nonpolar solvent"
+  },
+  {
+    "parent": "occurrent",
+    "child": "object"
+  },
+  {
+    "parent": "independent_continuant",
+    "child": "object_aggregate"
+  },
+  {
+    "parent": "measured property",
+    "child": "object_aggregate"
+  },
+  {
+    "parent": "continuant",
+    "child": "occurrent"
+  },
+  {
+    "parent": "entity",
+    "child": "occurrent"
+  },
+  {
+    "parent": "object",
+    "child": "occurrent"
+  },
+  {
+    "parent": "process",
+    "child": "occurrent"
+  },
+  {
+    "parent": "spatial_region",
+    "child": "one_dimensional_region"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "organic compound"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "organic compound"
+  },
+  {
+    "parent": "compound",
+    "child": "organic compound"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "organic group"
+  },
+  {
+    "parent": "chemical interaction",
+    "child": "organic reaction"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "organic reaction"
+  },
+  {
+    "parent": "chemical reaction",
+    "child": "organic reaction"
+  },
+  {
+    "parent": "process",
+    "child": "organic reaction"
+  },
+  {
+    "parent": "Concentration",
+    "child": "pH"
+  },
+  {
+    "parent": "acidity",
+    "child": "pH"
+  },
+  {
+    "parent": "amount of substance concentration",
+    "child": "pH"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "pH"
+  },
+  {
+    "parent": "concentration unit",
+    "child": "pH"
+  },
+  {
+    "parent": "pH unit",
+    "child": "pH"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "pH unit"
+  },
+  {
+    "parent": "concentration unit",
+    "child": "pH unit"
+  },
+  {
+    "parent": "unit",
+    "child": "pH unit"
+  },
+  {
+    "parent": "MolecularQuality",
+    "child": "partition coefficient"
+  },
+  {
+    "parent": "Concentration",
+    "child": "parts per notation"
+  },
+  {
+    "parent": "concentration unit",
+    "child": "parts per notation"
+  },
+  {
+    "parent": "element",
+    "child": "periodic table element"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "permeability"
+  },
+  {
+    "parent": "measured property",
+    "child": "permeability"
+  },
+  {
+    "parent": "angle",
+    "child": "plane angle"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "plastics"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "plastics"
+  },
+  {
+    "parent": "material",
+    "child": "plastics"
+  },
+  {
+    "parent": "material category",
+    "child": "plastics"
+  },
+  {
+    "parent": "polymers",
+    "child": "plastics"
+  },
+  {
+    "parent": "space group",
+    "child": "point group"
+  },
+  {
+    "parent": "space group property",
+    "child": "point group"
+  },
+  {
+    "parent": "chemical agent",
+    "child": "polar solvent"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "polar solvent"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "polar solvent"
+  },
+  {
+    "parent": "polarity",
+    "child": "polar solvent"
+  },
+  {
+    "parent": "solvent",
+    "child": "polar solvent"
+  },
+  {
+    "parent": "area",
+    "child": "polar surface area"
+  },
+  {
+    "parent": "MolecularQuality",
+    "child": "polarity"
+  },
+  {
+    "parent": "electronic interaction",
+    "child": "polarity"
+  },
+  {
+    "parent": "quality",
+    "child": "polarity"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "polymers"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "polymers"
+  },
+  {
+    "parent": "material",
+    "child": "polymers"
+  },
+  {
+    "parent": "material category",
+    "child": "polymers"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "poor metal"
+  },
+  {
+    "parent": "material category",
+    "child": "poor metal"
+  },
+  {
+    "parent": "material quality",
+    "child": "poor metal"
+  },
+  {
+    "parent": "electric charge",
+    "child": "positive charge"
+  },
+  {
+    "parent": "polarity",
+    "child": "positive charge"
+  },
+  {
+    "parent": "measured property",
+    "child": "potential difference"
+  },
+  {
+    "parent": "extensive property",
+    "child": "power"
+  },
+  {
+    "parent": "measured property",
+    "child": "power"
+  },
+  {
+    "parent": "quality",
+    "child": "power"
+  },
+  {
+    "parent": "chemical reaction",
+    "child": "precipitation reaction"
+  },
+  {
+    "parent": "inorganic reaction",
+    "child": "precipitation reaction"
+  },
+  {
+    "parent": "process",
+    "child": "precipitation reaction"
+  },
+  {
+    "parent": "intensive property",
+    "child": "pressure"
+  },
+  {
+    "parent": "unit",
+    "child": "pressure unit"
+  },
+  {
+    "parent": "amine",
+    "child": "primary amine group"
+  },
+  {
+    "parent": "amine group",
+    "child": "primary amine group"
+  },
+  {
+    "parent": "organic group",
+    "child": "primary amine group"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "process"
+  },
+  {
+    "parent": "occurrent",
+    "child": "process"
+  },
+  {
+    "parent": "processual_context",
+    "child": "process"
+  },
+  {
+    "parent": "processual_entity",
+    "child": "process"
+  },
+  {
+    "parent": "process",
+    "child": "process_boundary"
+  },
+  {
+    "parent": "processual_context",
+    "child": "process_boundary"
+  },
+  {
+    "parent": "processual_entity",
+    "child": "process_boundary"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "processual_context"
+  },
+  {
+    "parent": "processual_entity",
+    "child": "processual_context"
+  },
+  {
+    "parent": "realizable_entity",
+    "child": "processual_context"
+  },
+  {
+    "parent": "entity",
+    "child": "processual_entity"
+  },
+  {
+    "parent": "process",
+    "child": "processual_entity"
+  },
+  {
+    "parent": "realizable_entity",
+    "child": "processual_entity"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "pubchem cid"
+  },
+  {
+    "parent": "identifier",
+    "child": "pubchem cid"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "pure substance"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "pure substance"
+  },
+  {
+    "parent": "compound",
+    "child": "pure substance"
+  },
+  {
+    "parent": "mixture",
+    "child": "pure substance"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "quality"
+  },
+  {
+    "parent": "continuant",
+    "child": "quality"
+  },
+  {
+    "parent": "material quality",
+    "child": "quality"
+  },
+  {
+    "parent": "measured property",
+    "child": "quality"
+  },
+  {
+    "parent": "occurrent",
+    "child": "quality"
+  },
+  {
+    "parent": "chemical phase",
+    "child": "quark gluon plasma phase"
+  },
+  {
+    "parent": "uncommon chemical phase",
+    "child": "quark gluon plasma phase"
+  },
+  {
+    "parent": "electromagnetic radation",
+    "child": "radiant intensity"
+  },
+  {
+    "parent": "intensive property",
+    "child": "radiant intensity"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "radiant intensity unit"
+  },
+  {
+    "parent": "electromagnetic radation",
+    "child": "radiant intensity unit"
+  },
+  {
+    "parent": "electromagnetic radiation unit",
+    "child": "radiant intensity unit"
+  },
+  {
+    "parent": "unit",
+    "child": "radiant intensity unit"
+  },
+  {
+    "parent": "electromagnetic radation",
+    "child": "radiation"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "radiation unit"
+  },
+  {
+    "parent": "electromagnetic radation",
+    "child": "radiation unit"
+  },
+  {
+    "parent": "electromagnetic radiation unit",
+    "child": "radiation unit"
+  },
+  {
+    "parent": "unit",
+    "child": "radiation unit"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "radioactivity activity"
+  },
+  {
+    "parent": "radiation",
+    "child": "radioactivity activity"
+  },
+  {
+    "parent": "entity",
+    "child": "realizable_entity"
+  },
+  {
+    "parent": "measured property",
+    "child": "realizable_entity"
+  },
+  {
+    "parent": "continuant",
+    "child": "ring"
+  },
+  {
+    "parent": "object",
+    "child": "ring"
+  },
+  {
+    "parent": "processual_entity",
+    "child": "role"
+  },
+  {
+    "parent": "periodic block",
+    "child": "s-block element"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "scaled unit"
+  },
+  {
+    "parent": "occurrent",
+    "child": "scattered_spatiotemporal_region"
+  },
+  {
+    "parent": "spatial_region",
+    "child": "scattered_spatiotemporal_region"
+  },
+  {
+    "parent": "spatiotemporal_region",
+    "child": "scattered_spatiotemporal_region"
+  },
+  {
+    "parent": "connected_temporal_region",
+    "child": "scattered_temporal_region"
+  },
+  {
+    "parent": "continuant",
+    "child": "scattered_temporal_region"
+  },
+  {
+    "parent": "occurrent",
+    "child": "scattered_temporal_region"
+  },
+  {
+    "parent": "scattered_spatiotemporal_region",
+    "child": "scattered_temporal_region"
+  },
+  {
+    "parent": "spatiotemporal_region",
+    "child": "scattered_temporal_region"
+  },
+  {
+    "parent": "temporal_region",
+    "child": "scattered_temporal_region"
+  },
+  {
+    "parent": "amine",
+    "child": "secondary amine"
+  },
+  {
+    "parent": "amine group",
+    "child": "secondary amine"
+  },
+  {
+    "parent": "secondary amine group",
+    "child": "secondary amine"
+  },
+  {
+    "parent": "amine",
+    "child": "secondary amine group"
+  },
+  {
+    "parent": "amine group",
+    "child": "secondary amine group"
+  },
+  {
+    "parent": "organic group",
+    "child": "secondary amine group"
+  },
+  {
+    "parent": "secondary amine",
+    "child": "secondary amine group"
+  },
+  {
+    "parent": "element",
+    "child": "series element"
+  },
+  {
+    "parent": "periodic table element",
+    "child": "series element"
+  },
+  {
+    "parent": "elastic modulus",
+    "child": "shear modulus"
+  },
+  {
+    "parent": "extensive property",
+    "child": "shear modulus"
+  },
+  {
+    "parent": "intensive property",
+    "child": "shear modulus"
+  },
+  {
+    "parent": "measured property",
+    "child": "shear modulus"
+  },
+  {
+    "parent": "angle",
+    "child": "solid angle"
+  },
+  {
+    "parent": "angle unit",
+    "child": "solid angle unit"
+  },
+  {
+    "parent": "unit",
+    "child": "solid angle unit"
+  },
+  {
+    "parent": "Concentration",
+    "child": "solute"
+  },
+  {
+    "parent": "Reagent",
+    "child": "solute"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "solute"
+  },
+  {
+    "parent": "compound",
+    "child": "solute"
+  },
+  {
+    "parent": "Reagent",
+    "child": "solvent"
+  },
+  {
+    "parent": "chemical agent",
+    "child": "solvent"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "solvent"
+  },
+  {
+    "parent": "chemical substance",
+    "child": "solvent"
+  },
+  {
+    "parent": "compound",
+    "child": "solvent"
+  },
+  {
+    "parent": "liquid phase",
+    "child": "solvent"
+  },
+  {
+    "parent": "mixture",
+    "child": "solvent"
+  },
+  {
+    "parent": "space group property",
+    "child": "space group"
+  },
+  {
+    "parent": "measured property",
+    "child": "space group property"
+  },
+  {
+    "parent": "realizable_entity",
+    "child": "space group property"
+  },
+  {
+    "parent": "continuant",
+    "child": "spatial_region"
+  },
+  {
+    "parent": "independent_continuant",
+    "child": "spatial_region"
+  },
+  {
+    "parent": "occurrent",
+    "child": "spatial_region"
+  },
+  {
+    "parent": "occurrent",
+    "child": "spatiotemporal_region"
+  },
+  {
+    "parent": "scattered_spatiotemporal_region",
+    "child": "spatiotemporal_region"
+  },
+  {
+    "parent": "spatial_region",
+    "child": "spatiotemporal_region"
+  },
+  {
+    "parent": "energy",
+    "child": "specific energy"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "specific entropy"
+  },
+  {
+    "parent": "density",
+    "child": "specific entropy"
+  },
+  {
+    "parent": "entropy",
+    "child": "specific entropy"
+  },
+  {
+    "parent": "measured property",
+    "child": "specific entropy"
+  },
+  {
+    "parent": "density unit",
+    "child": "specific entropy unit"
+  },
+  {
+    "parent": "entropy unit",
+    "child": "specific entropy unit"
+  },
+  {
+    "parent": "unit",
+    "child": "specific entropy unit"
+  },
+  {
+    "parent": "heat capacity",
+    "child": "specific heat"
+  },
+  {
+    "parent": "intensive property",
+    "child": "specific heat"
+  },
+  {
+    "parent": "measured property",
+    "child": "specific volume"
+  },
+  {
+    "parent": "volume",
+    "child": "specific volume"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "specific volume unit"
+  },
+  {
+    "parent": "unit",
+    "child": "specific volume unit"
+  },
+  {
+    "parent": "volume unit",
+    "child": "specific volume unit"
+  },
+  {
+    "parent": "chemical conformation",
+    "child": "staggered conformation"
+  },
+  {
+    "parent": "LIsomer",
+    "child": "stereoisomer"
+  },
+  {
+    "parent": "OpticalIsomer",
+    "child": "stereoisomer"
+  },
+  {
+    "parent": "isomer",
+    "child": "stereoisomer"
+  },
+  {
+    "parent": "organic group",
+    "child": "sulfonyl halide group"
+  },
+  {
+    "parent": "chemical phase",
+    "child": "super fluid phase"
+  },
+  {
+    "parent": "common chemical phase",
+    "child": "super fluid phase"
+  },
+  {
+    "parent": "liquid phase",
+    "child": "super fluid phase"
+  },
+  {
+    "parent": "uncommon chemical phase",
+    "child": "super fluid phase"
+  },
+  {
+    "parent": "chemical conformation",
+    "child": "syn conformation"
+  },
+  {
+    "parent": "measured property",
+    "child": "temperature"
+  },
+  {
+    "parent": "connected_temporal_region",
+    "child": "temporal_region"
+  },
+  {
+    "parent": "continuant",
+    "child": "temporal_region"
+  },
+  {
+    "parent": "occurrent",
+    "child": "temporal_region"
+  },
+  {
+    "parent": "realizable_entity",
+    "child": "temporal_region"
+  },
+  {
+    "parent": "scattered_spatiotemporal_region",
+    "child": "temporal_region"
+  },
+  {
+    "parent": "spatial_region",
+    "child": "temporal_region"
+  },
+  {
+    "parent": "spatiotemporal_region",
+    "child": "temporal_region"
+  },
+  {
+    "parent": "molecular geometry",
+    "child": "tetrahedral molecular geometry"
+  },
+  {
+    "parent": "conduction",
+    "child": "thermal conduction"
+  },
+  {
+    "parent": "measured property",
+    "child": "thermal conduction"
+  },
+  {
+    "parent": "conduction unit",
+    "child": "thermal conduction unit"
+  },
+  {
+    "parent": "unit",
+    "child": "thermal conduction unit"
+  },
+  {
+    "parent": "independent_continuant",
+    "child": "three_dimensional_region"
+  },
+  {
+    "parent": "spatial_region",
+    "child": "three_dimensional_region"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "time unit"
+  },
+  {
+    "parent": "unit",
+    "child": "time unit"
+  },
+  {
+    "parent": "electric charge",
+    "child": "total formal charge"
+  },
+  {
+    "parent": "formal charge",
+    "child": "total formal charge"
+  },
+  {
+    "parent": "negative charge",
+    "child": "total formal charge"
+  },
+  {
+    "parent": "positive charge",
+    "child": "total formal charge"
+  },
+  {
+    "parent": "molecular geometry",
+    "child": "trigonal planar molecular geometry"
+  },
+  {
+    "parent": "extensive property",
+    "child": "ultimate tensile strength"
+  },
+  {
+    "parent": "measured property",
+    "child": "ultimate tensile strength"
+  },
+  {
+    "parent": "chemical phase",
+    "child": "uncommon chemical phase"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "uncommon chemical phase"
+  },
+  {
+    "parent": "common chemical phase",
+    "child": "uncommon chemical phase"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "unit"
+  },
+  {
+    "parent": "measured property",
+    "child": "unit"
+  },
+  {
+    "parent": "power",
+    "child": "unit raised to power"
+  },
+  {
+    "parent": "chemical interaction",
+    "child": "van der Waal's interaction"
+  },
+  {
+    "parent": "electronic interaction",
+    "child": "van der Waal's interaction"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "velocity unit"
+  },
+  {
+    "parent": "unit",
+    "child": "velocity unit"
+  },
+  {
+    "parent": "chemical quality",
+    "child": "viscosity"
+  },
+  {
+    "parent": "measured property",
+    "child": "viscosity"
+  },
+  {
+    "parent": "measured property",
+    "child": "volume"
+  },
+  {
+    "parent": "spatial_region",
+    "child": "volume"
+  },
+  {
+    "parent": "density unit",
+    "child": "volume density unit"
+  },
+  {
+    "parent": "unit",
+    "child": "volume density unit"
+  },
+  {
+    "parent": "volume unit",
+    "child": "volume density unit"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "volume unit"
+  },
+  {
+    "parent": "unit",
+    "child": "volume unit"
+  },
+  {
+    "parent": "DerivedUnit",
+    "child": "wavenumber unit"
+  },
+  {
+    "parent": "electromagnetic radiation unit",
+    "child": "wavenumber unit"
+  },
+  {
+    "parent": "unit",
+    "child": "wavenumber unit"
+  },
+  {
+    "parent": "elastic modulus",
+    "child": "youngs modulus"
+  },
+  {
+    "parent": "scaled unit",
+    "child": "zetta scaled unit"
+  }
+]
