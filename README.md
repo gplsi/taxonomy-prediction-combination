@@ -62,7 +62,7 @@ For each child, a model's candidates are ranked by descending score. The highest
 |`reciprocal\_rank.json`|One parent per child from the union, chosen by the highest sum of reciprocal ranks with zero offset. A missing candidate contributes zero in that model's list.|
 |`transitive.json`|The supported top pairs after removing direct relations for which an alternative child-to-parent path remains.|
 
-The mean-score and reciprocal-rank rules break ties by ascending parent identifier. Each derived strategy writes an array of objects with `parent` and `child`. The transitive filter examines edges in lexicographic order by child and then parent. It keeps edges within strongly connected components and preserves self-loops. After filtering, it verifies that every node reaches the same set of nodes as before. This check can be costly on dense graphs.
+The mean-score and reciprocal-rank rules break ties by ascending parent identifier. Each derived strategy writes an array of objects with `parent` and `child`. The transitive filter examines edges in lexicographic order by child and then parent. It removes an edge only if, after removing it, the parent remains reachable from the child through a path of at least one edge. The same rule applies to edges within cycles and to self-loops. After filtering, it verifies that every node reaches the same set of nodes as before. This check can be costly on dense graphs.
 
 ### Worked example
 
