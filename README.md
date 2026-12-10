@@ -1,4 +1,4 @@
-# Taxonomy Prediction Analysis 
+# Taxonomy Prediction with Combination of Models Analysis 
 
 The predictions and gold-standard references for MatOnto and OBI are in `data/`. These inputs come from [taxonomy-prediction-combination](https://github.com/gplsi/taxonomy-prediction-combination/tree/9e71f6233757e43213aa34caee60502a060cd50f).
 
